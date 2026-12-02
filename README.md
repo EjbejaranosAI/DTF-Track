@@ -139,7 +139,8 @@ All weights are in `models/` and are installed with the package.
 
 | File | What it is | Used by |
 |---|---|---|
-| `spencer_adaboost/tiago_v3_2026-10-14.adaboost` | LiDAR leg detector **trained on TIAGo Pro** (laser at 21 cm) | `robot` profile (default) |
+| `spencer_adaboost/tiago_v4b_2026-12-02.adaboost` | LiDAR leg detector **trained on TIAGo Pro** (laser at 21 cm), two rooms | `robot` profile (default) |
+| `spencer_adaboost/tiago_v3_2026-10-14.adaboost` | Previous TIAGo Pro model (one room) | `adaboost_model:=tiago_v3_2026-10-14 adaboost_threshold:=-1.01` |
 | `spencer_adaboost/tiago_height21cm_v2.adaboost` | Previous TIAGo model | — |
 | `spencer_adaboost/lms500_..._rathausgasse.adaboost`, `spencer_rf/*.random_forest.gz` | Original [SPENCER](https://github.com/spencer-project/spencer_people_tracking) models (laser at ~70 cm) | `sim` profile |
 | `yolo/yolo26n_256.onnx` | YOLO26n for CPU (`yolo_backend: onnx`) | optional |
