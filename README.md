@@ -82,6 +82,7 @@ All are launch arguments (`ros2 launch dynamic_tracking dynamic_tracking.launch.
 | LiDAR only (no camera, no GPU) | `enable_yolo_detections:=false` |
 | No GPU, keep YOLO | `device:=cpu` (slower), or set `yolo_backend: onnx` in the YAML (uses `models/yolo/yolo26n_256.onnx`) |
 | Recover a person's old ID by appearance | `enable_reid:=true` |
+| Stricter Re-ID for crowds (fewer wrong merges) | `reid_threshold:=0.90` |
 | Only track inside a zone | `area_filter_zones_file:=<name or path>` (see below) |
 | Your own parameters | `params_file:=/path/to/params.yaml` |
 

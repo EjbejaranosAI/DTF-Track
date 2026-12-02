@@ -50,6 +50,9 @@ ap.add_argument("--seconds", type=float, default=120.0)
 ap.add_argument("--background", nargs="*", default=[],
                 help="for --label background: empty sessions recorded from the same robot pose")
 ap.add_argument("--notes", default="", help="free text stored in the manifest")
+ap.add_argument("--zone", nargs=4, type=float, metavar=("X_MIN", "X_MAX", "Y_MIN", "Y_MAX"),
+                help="labelling zone of this session (map frame, other map/room); "
+                     "default: the manifest's zone")
 args = ap.parse_args()
 
 out = session_path(args.name)
@@ -66,7 +69,8 @@ buf = tf2_ros.Buffer()
 tf2_ros.TransformListener(buf, node)
 scans, rows, feats = [], [], []
 t0 = [None]
-zone = load_manifest()["zone"]
+zone = (dict(zip(("x_min", "x_max", "y_min", "y_max"), args.zone)) if args.zone
+        else load_manifest()["zone"])
 
 # Live localization check: share of segments lying on /map obstacles (+-0.3 m) and
 # segments inside the labelling zone, printed every 5 s. Objects missing from the map
@@ -157,6 +161,8 @@ m["sessions"] = [s for s in m["sessions"] if s["name"] != args.name]
 entry = dict(name=args.name, label=args.label, group=args.group, scans=len(scans),
              segments=len(rows), robot_moved_m=round(moved, 2), robot_turned_deg=round(turned, 1),
              recorded=time.strftime("%Y-%m-%d %H:%M"))
+if args.zone:
+    entry["zone"] = zone
 if args.background:
     entry["background"] = args.background
 if args.notes:

@@ -64,6 +64,12 @@ def _launch_setup(context, *args, **kwargs):
     reid_enable = LaunchConfiguration("enable_reid").perform(context).strip()
     if reid_enable.lower() not in ("", "auto"):
         node_params["enable_reid"] = reid_enable.lower() in ("true", "1", "yes")
+    reid_thr = LaunchConfiguration("reid_threshold").perform(context).strip()
+    if reid_thr:  # stricter ReID (e.g. crowd): match, merge and strong thresholds together
+        t = float(reid_thr)
+        node_params["reid_match_threshold"] = t
+        node_params["reid_duplicate_threshold"] = t
+        node_params["reid_strong_threshold"] = min(0.99, t + 0.05)
     zones_file = LaunchConfiguration("area_filter_zones_file").perform(context).strip()
     if zones_file:
         node_params["area_filter_zones_file"] = "" if zones_file.lower() == "none" else zones_file
@@ -208,6 +214,12 @@ def generate_launch_description():
                 "enable_reid",
                 default_value="auto",
                 description="OSNet Re-ID (recovers IDs by appearance): true|false|auto (auto = YAML).",
+            ),
+            DeclareLaunchArgument(
+                "reid_threshold",
+                default_value="",
+                description="Stricter ReID, e.g. 0.90 for a crowd: match and gallery-merge threshold "
+                "(strong = +0.05); empty = YAML (0.75 / 0.8 / 0.85).",
             ),
             DeclareLaunchArgument(
                 "area_filter_enable",

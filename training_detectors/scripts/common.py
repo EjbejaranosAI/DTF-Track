@@ -260,7 +260,7 @@ def label_session(entry: dict, session: dict, manifest: dict, sessions_cache: di
     if kind == "empty":
         lab[:] = 0
     elif kind in ("zone", "zone_empty"):
-        inside = in_zone(x, y, manifest["zone"])
+        inside = in_zone(x, y, entry.get("zone", manifest["zone"]))  # zone per session (other map)
         good = np.ones(len(rows), bool)
         map_ = load_map(session)
         if min_map_agreement > 0.0 and map_ is not None:

@@ -66,6 +66,7 @@ Tips:
 - Record **at least 3 poses**, including one looking at the zone from the far side. The model generalises across poses, not from one pose.
 - Keep the robot **still** or moving slowly. Fast turns break localization and put walls inside the zone (`train.py` drops those scans, but you lose data).
 - Unplug the charging cable: a cable on the floor looks like a leg.
+- Another room or map: pass `--zone X_MIN X_MAX Y_MIN Y_MAX` (map frame) to `record_session.py`. The zone is stored with the session in the manifest and used for its labels, so sessions from different maps can be trained together.
 
 All labels:
 
