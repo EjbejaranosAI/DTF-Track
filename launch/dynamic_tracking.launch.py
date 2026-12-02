@@ -70,6 +70,14 @@ def _launch_setup(context, *args, **kwargs):
         node_params["reid_match_threshold"] = t
         node_params["reid_duplicate_threshold"] = t
         node_params["reid_strong_threshold"] = min(0.99, t + 0.05)
+    ada_model = LaunchConfiguration("adaboost_model").perform(context).strip()
+    if ada_model:  # e.g. tiago_v4b_2026-12-02 (file in models/spencer_adaboost/) or a path
+        node_params["spencer_adaboost_model_path"] = (
+            ada_model if "/" in ada_model else f"models/spencer_adaboost/{ada_model}"
+            + ("" if ada_model.endswith(".adaboost") else ".adaboost"))
+    ada_thr = LaunchConfiguration("adaboost_threshold").perform(context).strip()
+    if ada_thr:
+        node_params["spencer_adaboost_decision_threshold"] = float(ada_thr)
     zones_file = LaunchConfiguration("area_filter_zones_file").perform(context).strip()
     if zones_file:
         node_params["area_filter_zones_file"] = "" if zones_file.lower() == "none" else zones_file
@@ -214,6 +222,17 @@ def generate_launch_description():
                 "enable_reid",
                 default_value="auto",
                 description="OSNet Re-ID (recovers IDs by appearance): true|false|auto (auto = YAML).",
+            ),
+            DeclareLaunchArgument(
+                "adaboost_model",
+                default_value="",
+                description="LiDAR AdaBoost model: name in models/spencer_adaboost/ "
+                "(e.g. tiago_v4b_2026-12-02) or path; empty = YAML.",
+            ),
+            DeclareLaunchArgument(
+                "adaboost_threshold",
+                default_value="",
+                description="AdaBoost decision threshold (fp5 value printed by train.py); empty = YAML.",
             ),
             DeclareLaunchArgument(
                 "reid_threshold",

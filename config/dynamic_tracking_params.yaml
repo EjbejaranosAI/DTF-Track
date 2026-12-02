@@ -161,9 +161,9 @@ dynamic_tracking_node:
     spencer_rf_only_positive_classifications: false
     spencer_rf_postfilter_min_confidence: 0.0
     # Retrained on TIAGo data (laser at 21 cm), see training_detectors/detectors/adaboost/. Previous: tiago_height21cm_v2.adaboost (threshold -1.65)
-    spencer_adaboost_model_path: "models/spencer_adaboost/tiago_v3_2026-10-14.adaboost"
+    spencer_adaboost_model_path: "models/spencer_adaboost/tiago_v4b_2026-12-02.adaboost"
     # Threshold on the vote sum (DTREES_PREDICT_SUM): -1.01 ~ 5% false positives on the training set (run v3_2026-10-14)
-    spencer_adaboost_decision_threshold: -1.01
+    spencer_adaboost_decision_threshold: -0.5278
     leg_candidate_enable: true
     leg_min_span_deg: 2.5
     leg_max_span_deg: 24.0

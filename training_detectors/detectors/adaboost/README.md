@@ -2,8 +2,27 @@
 
 ## Deployed model
 
-`models/spencer_adaboost/tiago_v3_2026-10-14.adaboost`, threshold `-1.01` (run `v3_2026-10-14`).
-Previous: `tiago_height21cm_v2.adaboost`, threshold `-1.65` (dataset v2 only).
+`models/spencer_adaboost/tiago_v4b_2026-12-02.adaboost`, threshold `-0.5278` (run `v4b_2026-12-02`:
+datasets v2 + v3 + a second room with 2 robot poses, one with the person walking close around
+the robot). Previous: `tiago_v3_2026-10-14.adaboost`, threshold `-1.01`; before that
+`tiago_height21cm_v2.adaboost`, threshold `-1.65`.
+
+### v4b vs v3
+
+Leave-one-group-out in the new room: with the person close around the robot, v3 detects 21 %
+of the leg segments at 5 % false positives and v4b 82 % (trained on the other pose); in front
+of the robot both reach 99 %. In the lab groups v4b is on par except pos5 (lower).
+
+Live A/B in the new room (tracker only, Re-ID off, 2 min each, one person walking within
+2.5 m of the robot, samples every 2 s):
+
+| | v3 | **v4b** |
+|---|---|---|
+| Person tracked | 78 % | **93 %** |
+| Frozen track (no measurement for 5+ frames) | 17 % | **7 %** |
+| IDs for one person | 6 | **2** |
+
+### v3 vs v2
 
 Live test (3 min, one person walking over the whole zone with stops; robot moved during the
 test). **Not an isolated model comparison:** the v2 test was done before leg-pair fusion and

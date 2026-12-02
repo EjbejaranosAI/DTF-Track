@@ -1,0 +1,307 @@
+{
+  "run": "v4b_2026-12-02",
+  "detector": "adaboost",
+  "min_map_agreement": 0.5,
+  "totals": {
+    "person": 14956,
+    "not_person": 148014
+  },
+  "leave_one_group_out": {
+    "moving": {
+      "leg_heuristic": {
+        "auc": 0.7288,
+        "tp_at_fp5": 0.0845,
+        "tp_at_fp2": 0.0292,
+        "tp_at_fp1": 0.0029
+      },
+      "old adaboost (Spencer)": {
+        "auc": 0.713,
+        "tp_at_fp5": 0.2682,
+        "tp_at_fp2": 0.1283,
+        "tp_at_fp1": 0.0816
+      },
+      "old rf (Spencer)": {
+        "auc": 0.8998,
+        "tp_at_fp5": 0.688,
+        "tp_at_fp2": 0.5918,
+        "tp_at_fp1": 0.4431
+      },
+      "deployed adaboost (tiago_v3)": {
+        "auc": 0.9981,
+        "tp_at_fp5": 0.9883,
+        "tp_at_fp2": 0.9854,
+        "tp_at_fp1": 0.9854
+      },
+      "NEW adaboost": {
+        "auc": 0.995,
+        "tp_at_fp5": 0.9854,
+        "tp_at_fp2": 0.9854,
+        "tp_at_fp1": 0.9738
+      },
+      "_n": {
+        "person": 343,
+        "not_person": 6516
+      }
+    },
+    "pos1": {
+      "leg_heuristic": {
+        "auc": 0.8137,
+        "tp_at_fp5": 0.4683,
+        "tp_at_fp2": 0.4087,
+        "tp_at_fp1": 0.3316
+      },
+      "old adaboost (Spencer)": {
+        "auc": 0.5141,
+        "tp_at_fp5": 0.1644,
+        "tp_at_fp2": 0.1071,
+        "tp_at_fp1": 0.074
+      },
+      "old rf (Spencer)": {
+        "auc": 0.6552,
+        "tp_at_fp5": 0.2498,
+        "tp_at_fp2": 0.2498,
+        "tp_at_fp1": 0.2133
+      },
+      "deployed adaboost (tiago_v3)": {
+        "auc": 0.9989,
+        "tp_at_fp5": 0.9953,
+        "tp_at_fp2": 0.9916,
+        "tp_at_fp1": 0.9758
+      },
+      "NEW adaboost": {
+        "auc": 0.9731,
+        "tp_at_fp5": 0.8621,
+        "tp_at_fp2": 0.5221,
+        "tp_at_fp1": 0.4761
+      },
+      "_n": {
+        "person": 5133,
+        "not_person": 75177
+      }
+    },
+    "pos2": {
+      "leg_heuristic": {
+        "auc": 0.7951,
+        "tp_at_fp5": 0.3394,
+        "tp_at_fp2": 0.0336,
+        "tp_at_fp1": 0.0283
+      },
+      "old adaboost (Spencer)": {
+        "auc": 0.6711,
+        "tp_at_fp5": 0.0982,
+        "tp_at_fp2": 0.0736,
+        "tp_at_fp1": 0.055
+      },
+      "old rf (Spencer)": {
+        "auc": 0.8691,
+        "tp_at_fp5": 0.4671,
+        "tp_at_fp2": 0.3962,
+        "tp_at_fp1": 0.3962
+      },
+      "deployed adaboost (tiago_v3)": {
+        "auc": 0.9999,
+        "tp_at_fp5": 0.9997,
+        "tp_at_fp2": 0.9991,
+        "tp_at_fp1": 0.9986
+      },
+      "NEW adaboost": {
+        "auc": 0.9934,
+        "tp_at_fp5": 0.9717,
+        "tp_at_fp2": 0.8885,
+        "tp_at_fp1": 0.8885
+      },
+      "_n": {
+        "person": 5802,
+        "not_person": 23908
+      }
+    },
+    "pos3": {
+      "leg_heuristic": {
+        "auc": 0.6828,
+        "tp_at_fp5": 0.0585,
+        "tp_at_fp2": 0.0244,
+        "tp_at_fp1": 0.0171
+      },
+      "old adaboost (Spencer)": {
+        "auc": 0.6501,
+        "tp_at_fp5": 0.2488,
+        "tp_at_fp2": 0.1585,
+        "tp_at_fp1": 0.1171
+      },
+      "old rf (Spencer)": {
+        "auc": 0.8508,
+        "tp_at_fp5": 0.5073,
+        "tp_at_fp2": 0.439,
+        "tp_at_fp1": 0.3537
+      },
+      "deployed adaboost (tiago_v3)": {
+        "auc": 0.9993,
+        "tp_at_fp5": 0.9927,
+        "tp_at_fp2": 0.9927,
+        "tp_at_fp1": 0.9927
+      },
+      "NEW adaboost": {
+        "auc": 0.997,
+        "tp_at_fp5": 0.9854,
+        "tp_at_fp2": 0.9829,
+        "tp_at_fp1": 0.9805
+      },
+      "_n": {
+        "person": 410,
+        "not_person": 5371
+      }
+    },
+    "pos4": {
+      "leg_heuristic": {
+        "auc": 0.6732,
+        "tp_at_fp5": 0.1367,
+        "tp_at_fp2": 0.0305,
+        "tp_at_fp1": 0.0166
+      },
+      "old adaboost (Spencer)": {
+        "auc": 0.5806,
+        "tp_at_fp5": 0.0803,
+        "tp_at_fp2": 0.0157,
+        "tp_at_fp1": 0.0139
+      },
+      "old rf (Spencer)": {
+        "auc": 0.8165,
+        "tp_at_fp5": 0.4977,
+        "tp_at_fp2": 0.4977,
+        "tp_at_fp1": 0.4275
+      },
+      "deployed adaboost (tiago_v3)": {
+        "auc": 0.9999,
+        "tp_at_fp5": 1.0,
+        "tp_at_fp2": 0.9991,
+        "tp_at_fp1": 0.9954
+      },
+      "NEW adaboost": {
+        "auc": 0.9995,
+        "tp_at_fp5": 0.9972,
+        "tp_at_fp2": 0.9945,
+        "tp_at_fp1": 0.9935
+      },
+      "_n": {
+        "person": 1083,
+        "not_person": 5157
+      }
+    },
+    "pos5": {
+      "leg_heuristic": {
+        "auc": 0.7067,
+        "tp_at_fp5": 0.0602,
+        "tp_at_fp2": 0.0233,
+        "tp_at_fp1": 0.0197
+      },
+      "old adaboost (Spencer)": {
+        "auc": 0.5529,
+        "tp_at_fp5": 0.0479,
+        "tp_at_fp2": 0.0197,
+        "tp_at_fp1": 0.0123
+      },
+      "old rf (Spencer)": {
+        "auc": 0.6902,
+        "tp_at_fp5": 0.3034,
+        "tp_at_fp2": 0.2396,
+        "tp_at_fp1": 0.2396
+      },
+      "deployed adaboost (tiago_v3)": {
+        "auc": 0.9721,
+        "tp_at_fp5": 0.8133,
+        "tp_at_fp2": 0.7654,
+        "tp_at_fp1": 0.7322
+      },
+      "NEW adaboost": {
+        "auc": 0.9015,
+        "tp_at_fp5": 0.3993,
+        "tp_at_fp2": 0.3034,
+        "tp_at_fp1": 0.2494
+      },
+      "_n": {
+        "person": 814,
+        "not_person": 9955
+      }
+    },
+    "rectoria_pos1": {
+      "leg_heuristic": {
+        "auc": 0.5776,
+        "tp_at_fp5": 0.109,
+        "tp_at_fp2": 0.0737,
+        "tp_at_fp1": 0.0673
+      },
+      "old adaboost (Spencer)": {
+        "auc": 0.5174,
+        "tp_at_fp5": 0.0128,
+        "tp_at_fp2": 0.0016,
+        "tp_at_fp1": 0.0016
+      },
+      "old rf (Spencer)": {
+        "auc": 0.7666,
+        "tp_at_fp5": 0.4247,
+        "tp_at_fp2": 0.3221,
+        "tp_at_fp1": 0.2532
+      },
+      "deployed adaboost (tiago_v3)": {
+        "auc": 0.8809,
+        "tp_at_fp5": 0.2115,
+        "tp_at_fp2": 0.1234,
+        "tp_at_fp1": 0.0849
+      },
+      "NEW adaboost": {
+        "auc": 0.9703,
+        "tp_at_fp5": 0.8173,
+        "tp_at_fp2": 0.6683,
+        "tp_at_fp1": 0.5865
+      },
+      "_n": {
+        "person": 624,
+        "not_person": 10803
+      }
+    },
+    "rectoria_pos2": {
+      "leg_heuristic": {
+        "auc": 0.7488,
+        "tp_at_fp5": 0.2436,
+        "tp_at_fp2": 0.2262,
+        "tp_at_fp1": 0.2102
+      },
+      "old adaboost (Spencer)": {
+        "auc": 0.5334,
+        "tp_at_fp5": 0.0187,
+        "tp_at_fp2": 0.0174,
+        "tp_at_fp1": 0.0107
+      },
+      "old rf (Spencer)": {
+        "auc": 0.8344,
+        "tp_at_fp5": 0.4043,
+        "tp_at_fp2": 0.2784,
+        "tp_at_fp1": 0.2784
+      },
+      "deployed adaboost (tiago_v3)": {
+        "auc": 0.997,
+        "tp_at_fp5": 0.9933,
+        "tp_at_fp2": 0.9331,
+        "tp_at_fp1": 0.9331
+      },
+      "NEW adaboost": {
+        "auc": 0.9904,
+        "tp_at_fp5": 0.9893,
+        "tp_at_fp2": 0.759,
+        "tp_at_fp1": 0.759
+      },
+      "_n": {
+        "person": 747,
+        "not_person": 11127
+      }
+    }
+  },
+  "final_model": {
+    "model": "training_detectors/detectors/adaboost/runs/v4b_2026-12-02/tiago_v4b_2026-12-02.adaboost",
+    "thresholds_train_set": {
+      "fp5": -0.5278,
+      "fp2": 0.012,
+      "fp1": 0.5814
+    }
+  }
+}

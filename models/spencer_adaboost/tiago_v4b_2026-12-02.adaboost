@@ -1,0 +1,1489 @@
+%YAML:1.0
+detector_type: adaboost
+used_feature_dimensions:
+   - "Throw a coin."
+   - "Number of laser end points."
+   - "Mean of difference in range of consecutive beams."
+   - "Variance of difference in range of consecutive beams."
+   - "Variance from center of gravity."
+   - "Mean average deviation from median."
+   - "Width."
+   - "Min distance between points."
+   - "Max distance between points."
+   - "Ratio between min and max distance between points."
+   - "Circularity."
+   - "Radius of fitted circle."
+   - "Variance of distance from points to center of circle."
+   - "Minimal difference to radius."
+   - "Maximal difference to radius."
+   - "Ratio between min and max difference."
+   - "Area of rectangles to fitted circle center."
+   - "Boundary length."
+   - "Perimeter."
+   - "Contour regularity."
+   - "Mean curvature."
+   - "Mean angular difference."
+   - "Aspect ratio."
+   - "Linearity."
+   - "Linearity mean error."
+   - "Linearity min error."
+   - "Linearity max error."
+   - "Linearity ratio of min and max error."
+   - "Error of fitted quadratic b-spline."
+   - "Error of fitted cubic b-spline."
+   - "Distance."
+   - "Polygon Area."
+   - "Difference of longest and shortest beam."
+   - "Number of local minima (noise 0.01)."
+   - "Number of local minima (noise 0.02)."
+   - "Number of local minima (noise 0.03)."
+   - "Number of local minima (noise 0.04)."
+   - "Number of local minima (noise 0.05)."
+   - "Number of local minima (noise 0.06)."
+   - "Number of local minima (noise 0.07)."
+   - "Number of local minima (noise 0.08)."
+   - "Number of local minima (noise 0.09)."
+   - "Number of local minima (noise 0.10)."
+   - "Number of local minima (noise 0.11)."
+   - "Number of local minima (noise 0.12)."
+   - "Number of local minima (noise 0.13)."
+   - "Number of local minima (noise 0.14)."
+   - "Ratio between shortest and longest beam."
+   - "Jump distance to previous segment."
+   - "Jump distance to next segment."
+classifier:
+   format: 3
+   is_classifier: 1
+   var_all: 51
+   var_count: 50
+   ord_var_count: 50
+   cat_var_count: 1
+   training_params:
+      boosting_type: GentleAdaboost
+      use_surrogates: 0
+      max_categories: 10
+      regression_accuracy: 0.0099999997764825821
+      max_depth: 1
+      min_sample_count: 10
+      cross_validation_folds: 0
+      priors: !!opencv-matrix
+         rows: 2
+         cols: 1
+         dt: f
+         data: [ 1., 9.89663029 ]
+      weight_trimming_rate: 0.94999999999999996
+   global_var_idx: 1
+   var_idx: [ 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16,
+       17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32,
+       33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48,
+       49 ]
+   var_type: [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+       0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+       0, 0, 0, 0, 0, 0, 0, 0, 0, 1 ]
+   cat_ofs: [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+       0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+       0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+       0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+       0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ]
+   class_labels: [ 0, 1 ]
+   missing_subst: [ 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0.,
+       0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0.,
+       0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0.,
+       0., 0., 0., 0., 0., 0. ]
+   ntrees: 100
+   trees:
+      -
+         nodes:
+            -
+               depth: 0
+               value: 8.6987625131293856e-09
+               splits:
+                  - { var:30, quality:0.61195051670074463,
+                      le:3.3432521820068359 }
+            -
+               depth: 1
+               value: 0.78539507543620335
+            -
+               depth: 1
+               value: -0.77916266390650035
+      -
+         nodes:
+            -
+               depth: 0
+               value: 0.0022182347736808142
+               splits:
+                  - { var:49, quality:0.27832168340682983,
+                      le:2.107658863067627 }
+            -
+               depth: 1
+               value: -0.34470635107183756
+            -
+               depth: 1
+               value: 0.80445819593741241
+      -
+         nodes:
+            -
+               depth: 0
+               value: 0.0548067278616991
+               splits:
+                  - { var:11, quality:0.27792233228683472,
+                      le:0.19886587560176849 }
+            -
+               depth: 1
+               value: 0.35878915183227916
+            -
+               depth: 1
+               value: -0.84958294413921209
+      -
+         nodes:
+            -
+               depth: 0
+               value: -0.051705751317506314
+               splits:
+                  - { var:48, quality:0.19064906239509583,
+                      le:2.1405153274536133 }
+            -
+               depth: 1
+               value: -0.32822424566566777
+            -
+               depth: 1
+               value: 0.62808813535812835
+      -
+         nodes:
+            -
+               depth: 0
+               value: 0.01822946294174866
+               splits:
+                  - { var:30, quality:0.18877726793289185,
+                      le:1.4245293140411377 }
+            -
+               depth: 1
+               value: 0.99983931501074474
+            -
+               depth: 1
+               value: -0.17374595406886423
+      -
+         nodes:
+            -
+               depth: 0
+               value: 0.066386474117381758
+               splits:
+                  - { var:30, quality:0.1388384997844696,
+                      le:6.1947126388549805 }
+            -
+               depth: 1
+               value: 0.19626959057835808
+            -
+               depth: 1
+               value: -0.96863136923753257
+      -
+         nodes:
+            -
+               depth: 0
+               value: -0.022583806982062006
+               splits:
+                  - { var:30, quality:0.068433612585067749,
+                      le:1.423863410949707 }
+            -
+               depth: 1
+               value: 1.
+            -
+               depth: 1
+               value: -0.090075215397656408
+      -
+         nodes:
+            -
+               depth: 0
+               value: 0.022590532836007406
+               splits:
+                  - { var:21, quality:0.07060675323009491,
+                      le:1.0374517440795898 }
+            -
+               depth: 1
+               value: 0.15870522174844381
+            -
+               depth: 1
+               value: -0.50081725451672254
+      -
+         nodes:
+            -
+               depth: 0
+               value: -0.0046600083013681824
+               splits:
+                  - { var:49, quality:0.054601006209850311,
+                      le:1.4021480083465576 }
+            -
+               depth: 1
+               value: -0.18195640156775769
+            -
+               depth: 1
+               value: 0.31001493806001545
+      -
+         nodes:
+            -
+               depth: 0
+               value: -0.0062437145192804511
+               splits:
+                  - { var:6, quality:0.057487990707159042,
+                      le:0.43847757577896118 }
+            -
+               depth: 1
+               value: 0.078137256486112652
+            -
+               depth: 1
+               value: -0.69693281966593679
+      -
+         nodes:
+            -
+               depth: 0
+               value: 0.014343375492692415
+               splits:
+                  - { var:23, quality:0.061262097209692001,
+                      le:0.0025528315454721451 }
+            -
+               depth: 1
+               value: -0.21850705672939272
+            -
+               depth: 1
+               value: 0.28693823218199388
+      -
+         nodes:
+            -
+               depth: 0
+               value: 0.0017225067036625945
+               splits:
+                  - { var:48, quality:0.044796153903007507,
+                      le:4.4698762893676758 }
+            -
+               depth: 1
+               value: -0.053577541098673166
+            -
+               depth: 1
+               value: 0.85259504755553539
+      -
+         nodes:
+            -
+               depth: 0
+               value: 0.0099765759284851842
+               splits:
+                  - { var:7, quality:0.038354124873876572,
+                      le:0.0087133105844259262 }
+            -
+               depth: 1
+               value: 0.9552330296886582
+            -
+               depth: 1
+               value: -0.032408163211620669
+      -
+         nodes:
+            -
+               depth: 0
+               value: 0.012860067827165082
+               splits:
+                  - { var:26, quality:0.035351973026990891,
+                      le:0.12029771506786346 }
+            -
+               depth: 1
+               value: 0.072277384794359814
+            -
+               depth: 1
+               value: -0.60769172789280745
+      -
+         nodes:
+            -
+               depth: 0
+               value: -0.0024809827635413994
+               splits:
+                  - { var:30, quality:0.029596749693155289,
+                      le:6.3893184661865234 }
+            -
+               depth: 1
+               value: 0.031334196989385554
+            -
+               depth: 1
+               value: -0.92252139640771402
+      -
+         nodes:
+            -
+               depth: 0
+               value: -0.0049974886983937209
+               splits:
+                  - { var:48, quality:0.033973380923271179,
+                      le:0.89267450571060181 }
+            -
+               depth: 1
+               value: -0.18685202678163065
+            -
+               depth: 1
+               value: 0.19079492700411527
+      -
+         nodes:
+            -
+               depth: 0
+               value: 0.00081281525119218081
+               splits:
+                  - { var:22, quality:0.026042090728878975,
+                      le:0.9842604398727417 }
+            -
+               depth: 1
+               value: 0.17049940600595326
+            -
+               depth: 1
+               value: -0.16063147262956093
+      -
+         nodes:
+            -
+               depth: 0
+               value: -0.0065901161685888738
+               splits:
+                  - { var:48, quality:0.029338685795664787,
+                      le:0.23368644714355469 }
+            -
+               depth: 1
+               value: 0.28729388794890387
+            -
+               depth: 1
+               value: -0.11152060319408588
+      -
+         nodes:
+            -
+               depth: 0
+               value: 0.00073404963234270084
+               splits:
+                  - { var:49, quality:0.018440499901771545,
+                      le:4.9310340881347656 }
+            -
+               depth: 1
+               value: -0.020323645479589196
+            -
+               depth: 1
+               value: 0.9207328703132126
+      -
+         nodes:
+            -
+               depth: 0
+               value: 0.0060853031142727009
+               splits:
+                  - { var:49, quality:0.027019601315259933,
+                      le:3.6771144866943359 }
+            -
+               depth: 1
+               value: 0.070557205317520494
+            -
+               depth: 1
+               value: -0.43360119845320938
+      -
+         nodes:
+            -
+               depth: 0
+               value: -0.0070444670348377893
+               splits:
+                  - { var:28, quality:0.020331308245658875,
+                      le:0.0040302518755197525 }
+            -
+               depth: 1
+               value: -0.26988289188676123
+            -
+               depth: 1
+               value: 0.074039266180230767
+      -
+         nodes:
+            -
+               depth: 0
+               value: -0.0024373000679474813
+               splits:
+                  - { var:32, quality:0.02730877697467804,
+                      le:0.12560653686523438 }
+            -
+               depth: 1
+               value: 0.12674607389548165
+            -
+               depth: 1
+               value: -0.22479823930708534
+      -
+         nodes:
+            -
+               depth: 0
+               value: 0.0055328541259180098
+               splits:
+                  - { var:8, quality:0.023021167144179344,
+                      le:0.17469140887260437 }
+            -
+               depth: 1
+               value: -0.056588275990315864
+            -
+               depth: 1
+               value: 0.39510345842199801
+      -
+         nodes:
+            -
+               depth: 0
+               value: -0.0017617416498963909
+               splits:
+                  - { var:30, quality:0.019471028819680214,
+                      le:2.1014499664306641 }
+            -
+               depth: 1
+               value: 0.31950293488358433
+            -
+               depth: 1
+               value: -0.065539876062615132
+      -
+         nodes:
+            -
+               depth: 0
+               value: 0.0038190894301787363
+               splits:
+                  - { var:30, quality:0.028327323496341705,
+                      le:2.3554887771606445 }
+            -
+               depth: 1
+               value: -0.24492297651031938
+            -
+               depth: 1
+               value: 0.12363631259001499
+      -
+         nodes:
+            -
+               depth: 0
+               value: -0.00909182865448337
+               splits:
+                  - { var:30, quality:0.022515377029776573,
+                      le:4.1657695770263672 }
+            -
+               depth: 1
+               value: 0.092188826694195702
+            -
+               depth: 1
+               value: -0.24181640397013607
+      -
+         nodes:
+            -
+               depth: 0
+               value: 0.0075701756014951785
+               splits:
+                  - { var:49, quality:0.02057105116546154,
+                      le:0.75560426712036133 }
+            -
+               depth: 1
+               value: -0.1182511330131704
+            -
+               depth: 1
+               value: 0.17917379389763283
+      -
+         nodes:
+            -
+               depth: 0
+               value: -0.001582252970429364
+               splits:
+                  - { var:21, quality:0.021252473816275597,
+                      le:0.77912986278533936 }
+            -
+               depth: 1
+               value: 0.11171778157687472
+            -
+               depth: 1
+               value: -0.19879286660720535
+      -
+         nodes:
+            -
+               depth: 0
+               value: -0.0041346502304580555
+               splits:
+                  - { var:30, quality:0.020050441846251488,
+                      le:1.4234025478363037 }
+            -
+               depth: 1
+               value: 1.
+            -
+               depth: 1
+               value: -0.025136392984930336
+      -
+         nodes:
+            -
+               depth: 0
+               value: 0.0067836348201992603
+               splits:
+                  - { var:6, quality:0.016709774732589722,
+                      le:0.25396028161048889 }
+            -
+               depth: 1
+               value: 0.075580320986260954
+            -
+               depth: 1
+               value: -0.24807210916674757
+      -
+         nodes:
+            -
+               depth: 0
+               value: 0.0049693806271394452
+               splits:
+                  - { var:11, quality:0.024484248831868172,
+                      le:0.19854816794395447 }
+            -
+               depth: 1
+               value: -0.062898743058980883
+            -
+               depth: 1
+               value: 0.38382747139801737
+      -
+         nodes:
+            -
+               depth: 0
+               value: -0.018560572967481176
+               splits:
+                  - { var:18, quality:0.021942438557744026,
+                      le:1.6712702512741089 }
+            -
+               depth: 1
+               value: 0.010821400388121934
+            -
+               depth: 1
+               value: -0.78984843847280162
+      -
+         nodes:
+            -
+               depth: 0
+               value: 0.0070953997698889283
+               splits:
+                  - { var:38, quality:0.017952943220734596, le:0.5 }
+            -
+               depth: 1
+               value: -0.028943707129901113
+            -
+               depth: 1
+               value: 0.52980373545643489
+      -
+         nodes:
+            -
+               depth: 0
+               value: 0.002217320025322407
+               splits:
+                  - { var:48, quality:0.017097681760787964,
+                      le:1.4771914482116699 }
+            -
+               depth: 1
+               value: -0.10302851398566489
+            -
+               depth: 1
+               value: 0.17314822894567267
+      -
+         nodes:
+            -
+               depth: 0
+               value: 0.00087908485183158772
+               splits:
+                  - { var:48, quality:0.027504369616508484,
+                      le:3.7700839042663574 }
+            -
+               depth: 1
+               value: 0.069605285091029201
+            -
+               depth: 1
+               value: -0.41983208492310681
+      -
+         nodes:
+            -
+               depth: 0
+               value: -0.0046217949690540014
+               splits:
+                  - { var:48, quality:0.023873267695307732,
+                      le:4.145561695098877 }
+            -
+               depth: 1
+               value: -0.044713665215732182
+            -
+               depth: 1
+               value: 0.62162705674490681
+      -
+         nodes:
+            -
+               depth: 0
+               value: 0.0041038364913530065
+               splits:
+                  - { var:2, quality:0.015777111053466797,
+                      le:0.0057222843170166016 }
+            -
+               depth: 1
+               value: -0.35107942044218376
+            -
+               depth: 1
+               value: 0.050806154887503126
+      -
+         nodes:
+            -
+               depth: 0
+               value: -0.0044394490060633146
+               splits:
+                  - { var:30, quality:0.015433380380272865,
+                      le:6.700714111328125 }
+            -
+               depth: 1
+               value: 0.011858741885204669
+            -
+               depth: 1
+               value: -1.
+      -
+         nodes:
+            -
+               depth: 0
+               value: -0.00099922904707252114
+               splits:
+                  - { var:49, quality:0.010721247643232346,
+                      le:0.042345009744167328 }
+            -
+               depth: 1
+               value: 0.23959022228761653
+            -
+               depth: 1
+               value: -0.04790243041380296
+      -
+         nodes:
+            -
+               depth: 0
+               value: 0.0015251310211116184
+               splits:
+                  - { var:49, quality:0.012358157895505428,
+                      le:4.1838197708129883 }
+            -
+               depth: 1
+               value: -0.023855995186249274
+            -
+               depth: 1
+               value: 0.51370996696519011
+      -
+         nodes:
+            -
+               depth: 0
+               value: 0.0022515548914949202
+               splits:
+                  - { var:49, quality:0.014811488799750805,
+                      le:4.0046672821044922 }
+            -
+               depth: 1
+               value: 0.041176273299443053
+            -
+               depth: 1
+               value: -0.39786893969201931
+      -
+         nodes:
+            -
+               depth: 0
+               value: -0.0033274441137143805
+               splits:
+                  - { var:30, quality:0.013279945589601994,
+                      le:1.6607958078384399 }
+            -
+               depth: 1
+               value: -0.3519236455235632
+            -
+               depth: 1
+               value: 0.036728205057767832
+      -
+         nodes:
+            -
+               depth: 0
+               value: -0.0026833531376292204
+               splits:
+                  - { var:30, quality:0.016736248508095741,
+                      le:2.1021535396575928 }
+            -
+               depth: 1
+               value: 0.30484708312375625
+            -
+               depth: 1
+               value: -0.059945749017056897
+      -
+         nodes:
+            -
+               depth: 0
+               value: 0.0032751789992104727
+               splits:
+                  - { var:30, quality:0.01561352051794529,
+                      le:2.2797245979309082 }
+            -
+               depth: 1
+               value: -0.20663101419431673
+            -
+               depth: 1
+               value: 0.081518239499042591
+      -
+         nodes:
+            -
+               depth: 0
+               value: -0.0052251985396216715
+               splits:
+                  - { var:23, quality:0.01090218685567379,
+                      le:0.094651311635971069 }
+            -
+               depth: 1
+               value: 0.016352825172565373
+            -
+               depth: 1
+               value: -0.53564170235200603
+      -
+         nodes:
+            -
+               depth: 0
+               value: 0.0012135433266334044
+               splits:
+                  - { var:47, quality:0.010673433542251587,
+                      le:0.8813011646270752 }
+            -
+               depth: 1
+               value: 0.51654102387115519
+            -
+               depth: 1
+               value: -0.020574402504015318
+      -
+         nodes:
+            -
+               depth: 0
+               value: -0.00046918202456829733
+               splits:
+                  - { var:49, quality:0.011347405612468719,
+                      le:0.75657683610916138 }
+            -
+               depth: 1
+               value: -0.091746633815245074
+            -
+               depth: 1
+               value: 0.13021089047305973
+      -
+         nodes:
+            -
+               depth: 0
+               value: 0.0002400476652778597
+               splits:
+                  - { var:30, quality:0.011940797790884972,
+                      le:1.5200356245040894 }
+            -
+               depth: 1
+               value: 0.68548057046403399
+            -
+               depth: 1
+               value: -0.018101966445624913
+      -
+         nodes:
+            -
+               depth: 0
+               value: 0.0021373780781222857
+               splits:
+                  - { var:48, quality:0.010936854407191277,
+                      le:1.5625840425491333 }
+            -
+               depth: 1
+               value: -0.071605163768985805
+            -
+               depth: 1
+               value: 0.15809192225254262
+      -
+         nodes:
+            -
+               depth: 0
+               value: 0.0022313078186132654
+               splits:
+                  - { var:48, quality:0.01686471700668335,
+                      le:3.7718758583068848 }
+            -
+               depth: 1
+               value: 0.051051337017999444
+            -
+               depth: 1
+               value: -0.36128464965811186
+      -
+         nodes:
+            -
+               depth: 0
+               value: -0.0041521765366212566
+               splits:
+                  - { var:48, quality:0.010555807501077652,
+                      le:4.8915343284606934 }
+            -
+               depth: 1
+               value: -0.018078568138011165
+            -
+               depth: 1
+               value: 0.79197842949134234
+      -
+         nodes:
+            -
+               depth: 0
+               value: 0.0010871674810244713
+               splits:
+                  - { var:6, quality:0.010491715744137764,
+                      le:0.25570672750473022 }
+            -
+               depth: 1
+               value: 0.053199654779748098
+            -
+               depth: 1
+               value: -0.21047806686729456
+      -
+         nodes:
+            -
+               depth: 0
+               value: 0.0063259599229573719
+               splits:
+                  - { var:25, quality:0.011247096583247185,
+                      le:-0.049773257225751877 }
+            -
+               depth: 1
+               value: 0.19359281537034029
+            -
+               depth: 1
+               value: -0.056651090925758908
+      -
+         nodes:
+            -
+               depth: 0
+               value: -0.0036536065706596265
+               splits:
+                  - { var:14, quality:0.011177125386893749,
+                      le:4.1509330694911029e-14 }
+            -
+               depth: 1
+               value: 0.4346617410166928
+            -
+               depth: 1
+               value: -0.030465420807992812
+      -
+         nodes:
+            -
+               depth: 0
+               value: 0.0020710015931969315
+               splits:
+                  - { var:20, quality:0.008170747198164463,
+                      le:8.7611846923828125 }
+            -
+               depth: 1
+               value: -0.19392555778120377
+            -
+               depth: 1
+               value: 0.045930283425120233
+      -
+         nodes:
+            -
+               depth: 0
+               value: 0.0027934869773361703
+               splits:
+                  - { var:30, quality:0.0081740058958530426,
+                      le:5.6609973907470703 }
+            -
+               depth: 1
+               value: -0.026643866421465361
+            -
+               depth: 1
+               value: 0.29447424463203348
+      -
+         nodes:
+            -
+               depth: 0
+               value: -0.0048565550124416504
+               splits:
+                  - { var:30, quality:0.010076001286506653,
+                      le:6.1922788619995117 }
+            -
+               depth: 1
+               value: 0.01383048643793376
+            -
+               depth: 1
+               value: -0.57039884849488653
+      -
+         nodes:
+            -
+               depth: 0
+               value: 0.00053279018436594666
+               splits:
+                  - { var:48, quality:0.0079908920451998711,
+                      le:0.046386580914258957 }
+            -
+               depth: 1
+               value: 0.22942304514678347
+            -
+               depth: 1
+               value: -0.036125662288739382
+      -
+         nodes:
+            -
+               depth: 0
+               value: 0.0030836498866854745
+               splits:
+                  - { var:30, quality:0.011494345031678677,
+                      le:1.6607958078384399 }
+            -
+               depth: 1
+               value: -0.33777603491041858
+            -
+               depth: 1
+               value: 0.03855217603821004
+      -
+         nodes:
+            -
+               depth: 0
+               value: -0.0031749264348095931
+               splits:
+                  - { var:30, quality:0.012960333377122879,
+                      le:2.1021535396575928 }
+            -
+               depth: 1
+               value: 0.2821627943018179
+            -
+               depth: 1
+               value: -0.050882090919899189
+      -
+         nodes:
+            -
+               depth: 0
+               value: 0.00375162924417531
+               splits:
+                  - { var:30, quality:0.010362534783780575,
+                      le:2.1726250648498535 }
+            -
+               depth: 1
+               value: -0.20189431095220153
+            -
+               depth: 1
+               value: 0.056714873236131627
+      -
+         nodes:
+            -
+               depth: 0
+               value: -0.0034362811289891985
+               splits:
+                  - { var:19, quality:0.0083319060504436493,
+                      le:0.19428931176662445 }
+            -
+               depth: 1
+               value: 0.22353608615525256
+            -
+               depth: 1
+               value: -0.042002788940487742
+      -
+         nodes:
+            -
+               depth: 0
+               value: 0.00023252437278862569
+               splits:
+                  - { var:48, quality:0.0072919605299830437,
+                      le:0.024230238050222397 }
+            -
+               depth: 1
+               value: -0.37799392944175381
+            -
+               depth: 1
+               value: 0.020478094737136045
+      -
+         nodes:
+            -
+               depth: 0
+               value: -0.00070720478845459926
+               splits:
+                  - { var:49, quality:0.0083472104743123055,
+                      le:0.051395736634731293 }
+            -
+               depth: 1
+               value: 0.20642380219076772
+            -
+               depth: 1
+               value: -0.043056571822988568
+      -
+         nodes:
+            -
+               depth: 0
+               value: 0.0030122982702707347
+               splits:
+                  - { var:24, quality:0.009497365914285183,
+                      le:2.6663830794859678e-05 }
+            -
+               depth: 1
+               value: -0.22446115516614015
+            -
+               depth: 1
+               value: 0.046915488195680567
+      -
+         nodes:
+            -
+               depth: 0
+               value: -0.002709425809273692
+               splits:
+                  - { var:20, quality:0.0088124144822359085,
+                      le:2.4874258041381836 }
+            -
+               depth: 1
+               value: 0.54448567559731664
+            -
+               depth: 1
+               value: -0.019640528641282119
+      -
+         nodes:
+            -
+               depth: 0
+               value: -0.0012507202191323864
+               splits:
+                  - { var:1, quality:0.0097000254318118095, le:14.5 }
+            -
+               depth: 1
+               value: 0.033351928986042813
+            -
+               depth: 1
+               value: -0.29578042832428458
+      -
+         nodes:
+            -
+               depth: 0
+               value: 0.0052888060166461108
+               splits:
+                  - { var:32, quality:0.0070463460870087147,
+                      le:0.40918850898742676 }
+            -
+               depth: 1
+               value: -0.011387302182819076
+            -
+               depth: 1
+               value: 0.4483727788910859
+      -
+         nodes:
+            -
+               depth: 0
+               value: -0.0027645490508606068
+               splits:
+                  - { var:11, quality:0.010229175910353661,
+                      le:0.34489685297012329 }
+            -
+               depth: 1
+               value: 0.022888643643558661
+            -
+               depth: 1
+               value: -0.42217911440411687
+      -
+         nodes:
+            -
+               depth: 0
+               value: 0.0049957129164897082
+               splits:
+                  - { var:11, quality:0.010273699648678303,
+                      le:0.19854640960693359 }
+            -
+               depth: 1
+               value: -0.03318673602757477
+            -
+               depth: 1
+               value: 0.28749287442267574
+      -
+         nodes:
+            -
+               depth: 0
+               value: -0.0097206355012241352
+               splits:
+                  - { var:7, quality:0.0095270378515124321,
+                      le:0.024812387302517891 }
+            -
+               depth: 1
+               value: 0.059940490625832399
+            -
+               depth: 1
+               value: -0.15225107703377252
+      -
+         nodes:
+            -
+               depth: 0
+               value: 0.0048660784778434499
+               splits:
+                  - { var:49, quality:0.0077569838613271713,
+                      le:4.1464080810546875 }
+            -
+               depth: 1
+               value: -0.015160987941700401
+            -
+               depth: 1
+               value: 0.41139365620079538
+      -
+         nodes:
+            -
+               depth: 0
+               value: 0.0010895988959402569
+               splits:
+                  - { var:49, quality:0.0096893962472677231,
+                      le:3.6896486282348633 }
+            -
+               depth: 1
+               value: 0.036132276280802872
+            -
+               depth: 1
+               value: -0.28993178339943609
+      -
+         nodes:
+            -
+               depth: 0
+               value: -0.002448503543130569
+               splits:
+                  - { var:49, quality:0.0086262905970215797,
+                      le:1.5687341690063477 }
+            -
+               depth: 1
+               value: -0.056095472159850543
+            -
+               depth: 1
+               value: 0.16664797344931737
+      -
+         nodes:
+            -
+               depth: 0
+               value: 0.0010704550094120609
+               splits:
+                  - { var:49, quality:0.0076279817149043083,
+                      le:2.9607679843902588 }
+            -
+               depth: 1
+               value: 0.038955061906612652
+            -
+               depth: 1
+               value: -0.21080896920735595
+      -
+         nodes:
+            -
+               depth: 0
+               value: -0.0016735006691168629
+               splits:
+                  - { var:1, quality:0.006919350940734148, le:22.5 }
+            -
+               depth: 1
+               value: 0.014110752758321764
+            -
+               depth: 1
+               value: -0.46291625989707702
+      -
+         nodes:
+            -
+               depth: 0
+               value: 0.0023471733913036498
+               splits:
+                  - { var:48, quality:0.0069143646396696568,
+                      le:0.63331151008605957 }
+            -
+               depth: 1
+               value: -0.085138705860114419
+            -
+               depth: 1
+               value: 0.085439423224889982
+      -
+         nodes:
+            -
+               depth: 0
+               value: 0.00043927583870919485
+               splits:
+                  - { var:48, quality:0.0078965630382299423,
+                      le:0.018317954614758492 }
+            -
+               depth: 1
+               value: 0.78971347615782339
+            -
+               depth: 1
+               value: -0.010091908336017127
+      -
+         nodes:
+            -
+               depth: 0
+               value: -0.00033473692494059555
+               splits:
+                  - { var:49, quality:0.0069137103855609894,
+                      le:4.1329631805419922 }
+            -
+               depth: 1
+               value: -0.019901268061672812
+            -
+               depth: 1
+               value: 0.37137114206630173
+      -
+         nodes:
+            -
+               depth: 0
+               value: 0.0017819504690241802
+               splits:
+                  - { var:30, quality:0.0062808319926261902,
+                      le:2.1014499664306641 }
+            -
+               depth: 1
+               value: 0.21068697633334907
+            -
+               depth: 1
+               value: -0.029847668211401734
+      -
+         nodes:
+            -
+               depth: 0
+               value: 0.00062857968590450614
+               splits:
+                  - { var:19, quality:0.0097582070156931877,
+                      le:0.17068345844745636 }
+            -
+               depth: 1
+               value: -0.37619185065383332
+            -
+               depth: 1
+               value: 0.027866800422616005
+      -
+         nodes:
+            -
+               depth: 0
+               value: -0.0018742902106605101
+               splits:
+                  - { var:21, quality:0.0082869147881865501,
+                      le:0.74610090255737305 }
+            -
+               depth: 1
+               value: 0.071650635784009847
+            -
+               depth: 1
+               value: -0.12035696407494212
+      -
+         nodes:
+            -
+               depth: 0
+               value: -0.0020770290041354118
+               splits:
+                  - { var:19, quality:0.0064850142225623131,
+                      le:0.16410680115222931 }
+            -
+               depth: 1
+               value: 0.44894359099775338
+            -
+               depth: 1
+               value: -0.017181164775642303
+      -
+         nodes:
+            -
+               depth: 0
+               value: 0.0021756064175694509
+               splits:
+                  - { var:49, quality:0.0092790555208921432,
+                      le:0.023236848413944244 }
+            -
+               depth: 1
+               value: -0.38342648421557529
+            -
+               depth: 1
+               value: 0.027493655889727065
+      -
+         nodes:
+            -
+               depth: 0
+               value: -0.0024185685678223216
+               splits:
+                  - { var:30, quality:0.0063049769960343838,
+                      le:2.7899534702301025 }
+            -
+               depth: 1
+               value: 0.10770774038103532
+            -
+               depth: 1
+               value: -0.062545735004002567
+      -
+         nodes:
+            -
+               depth: 0
+               value: 0.0040249536675109419
+               splits:
+                  - { var:25, quality:0.0067474097013473511,
+                      le:-0.017394455149769783 }
+            -
+               depth: 1
+               value: 0.069925082494047372
+            -
+               depth: 1
+               value: -0.10350520386694473
+      -
+         nodes:
+            -
+               depth: 0
+               value: -0.0012966751504145534
+               splits:
+                  - { var:15, quality:0.0078724920749664307,
+                      le:0.66493082046508789 }
+            -
+               depth: 1
+               value: -0.027067153824266891
+            -
+               depth: 1
+               value: 0.32020157546125533
+      -
+         nodes:
+            -
+               depth: 0
+               value: -0.0012389276610122095
+               splits:
+                  - { var:9, quality:0.0053091445006430149,
+                      le:0.80423802137374878 }
+            -
+               depth: 1
+               value: -0.033790029572584007
+            -
+               depth: 1
+               value: 0.17038763028262199
+      -
+         nodes:
+            -
+               depth: 0
+               value: 0.00010241192449093309
+               splits:
+                  - { var:6, quality:0.0076340874657034874,
+                      le:0.065231099724769592 }
+            -
+               depth: 1
+               value: -0.19518119103534015
+            -
+               depth: 1
+               value: 0.041238338833205539
+      -
+         nodes:
+            -
+               depth: 0
+               value: -0.0016539600979066326
+               splits:
+                  - { var:48, quality:0.0057537443935871124,
+                      le:3.9393424987792969 }
+            -
+               depth: 1
+               value: 0.024679225316133695
+            -
+               depth: 1
+               value: -0.23154780933336586
+      -
+         nodes:
+            -
+               depth: 0
+               value: -0.00091651286422648006
+               splits:
+                  - { var:7, quality:0.0055805295705795288,
+                      le:0.039359487593173981 }
+            -
+               depth: 1
+               value: 0.015256932607066771
+            -
+               depth: 1
+               value: -0.36406423568069429
+      -
+         nodes:
+            -
+               depth: 0
+               value: 0.0017966077622421045
+               splits:
+                  - { var:21, quality:0.0069384831003844738,
+                      le:2.3287782669067383 }
+            -
+               depth: 1
+               value: -0.011465115182675583
+            -
+               depth: 1
+               value: 0.55227737752819162
+      -
+         nodes:
+            -
+               depth: 0
+               value: -0.00098449182485258976
+               splits:
+                  - { var:11, quality:0.005381707102060318,
+                      le:6.0908803939819336 }
+            -
+               depth: 1
+               value: -0.0070866015881287589
+            -
+               depth: 1
+               value: 0.92688107604953807
+      -
+         nodes:
+            -
+               depth: 0
+               value: 0.0018090160996446017
+               splits:
+                  - { var:48, quality:0.005428654607385397,
+                      le:4.3285140991210938 }
+            -
+               depth: 1
+               value: -0.011900644418469936
+            -
+               depth: 1
+               value: 0.41837887315919503
+      -
+         nodes:
+            -
+               depth: 0
+               value: -0.00053595281416246978
+               splits:
+                  - { var:1, quality:0.0056022717617452145, le:11.5 }
+            -
+               depth: 1
+               value: 0.036534211612753935
+            -
+               depth: 1
+               value: -0.159492315106154
+      -
+         nodes:
+            -
+               depth: 0
+               value: 0.0028766527718937247
+               splits:
+                  - { var:7, quality:0.0066321874037384987,
+                      le:0.015919703990221024 }
+            -
+               depth: 1
+               value: 0.13163984451684616
+            -
+               depth: 1
+               value: -0.051264351681592782
+      -
+         nodes:
+            -
+               depth: 0
+               value: 0.0019425398981317726
+               splits:
+                  - { var:30, quality:0.0072644338943064213,
+                      le:2.3542642593383789 }
+            -
+               depth: 1
+               value: -0.13988428248444623
+            -
+               depth: 1
+               value: 0.05581385571642726
+      -
+         nodes:
+            -
+               depth: 0
+               value: -0.0024236532068133815
+               splits:
+                  - { var:33, quality:0.0060210381634533405, le:1.5 }
+            -
+               depth: 1
+               value: -0.01983590433616516
+            -
+               depth: 1
+               value: 0.36123165194973689
+      -
+         nodes:
+            -
+               depth: 0
+               value: -0.0022861718313744333
+               splits:
+                  - { var:30, quality:0.0062002693302929401,
+                      le:2.0686876773834229 }
+            -
+               depth: 1
+               value: 0.20898560377058761
+            -
+               depth: 1
+               value: -0.033142999003649878
+      -
+         nodes:
+            -
+               depth: 0
+               value: 0.0014805525618579768
+               splits:
+                  - { var:30, quality:0.0066697136498987675,
+                      le:1.6614453792572021 }
+            -
+               depth: 1
+               value: -0.26522533244865082
+            -
+               depth: 1
+               value: 0.02778648452064468
